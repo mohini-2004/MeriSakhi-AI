@@ -15,33 +15,48 @@ intelligent safety features.
 ![React](https://img.shields.io/badge/React-Frontend-61DAFB?logo=react)
 ![Vite](https://img.shields.io/badge/Vite-Build%20Tool-646CFF?logo=vite)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow?logo=javascript)
+![Node.js](https://img.shields.io/badge/Node.js-Backend-339933?logo=node.js)
+![MongoDB](https://img.shields.io/badge/MongoDB-Database-47A248?logo=mongodb)
 ![Project](https://img.shields.io/badge/Project-Academic%20Major%20Project-green)
 
 </div>
 
 ---
 
+## 🔗 Quick Links
+
+| Resource | Platform | Link |
+|:---|:---|:---|
+| Live Website | Netlify | [MeriSakhi AI](https://merisakhi-ai.netlify.app/) |
+| Source Code | GitHub | [GitHub Repository](https://github.com/mohini-2004/MeriSakhi-AI) |
+
+---
+
 ## 📌 About the Project
 
 MeriSakhi AI is an AI-assisted women's safety and smart mobility
-web application developed as a final-year academic project.
+web application developed as a final-year academic major project.
 
-The project aims to provide a unified platform where users can
-access safety-related tools, manage trusted contacts, explore
-safety information and get assistance during potentially unsafe
-situations.
+The platform aims to bring multiple safety-oriented services
+together in one place, helping users access emergency assistance,
+manage trusted contacts, explore safety information and improve
+their travel safety experience.
 
-It focuses on making safety resources more accessible through
-a simple, responsive and user-friendly interface.
+The application focuses on providing a simple, responsive and
+user-friendly interface with scope for intelligent safety features.
 
 ## 🎯 Problem Statement
 
-Women may face safety challenges while travelling or commuting.
-Accessing emergency assistance, sharing location and finding
-reliable safety information can sometimes be difficult.
+Women may encounter safety challenges while travelling,
+commuting or navigating unfamiliar locations.
 
-MeriSakhi AI aims to address these challenges by bringing
-multiple safety-oriented features together in one platform.
+Accessing emergency assistance, sharing location with trusted
+people and finding relevant safety information can sometimes
+be difficult.
+
+MeriSakhi AI aims to address these challenges by providing a
+unified digital platform for safety awareness, emergency support
+and smart mobility assistance.
 
 ## ✨ Key Features
 
@@ -49,22 +64,22 @@ multiple safety-oriented features together in one platform.
 - **Emergency SOS:** Dedicated emergency assistance interface.
 - **Safety Map:** Map-based safety and location exploration.
 - **Guardian Network:** Interface for managing trusted contacts.
-- **Journey Safety:** Concept for journey monitoring and check-ins.
-- **AI-Assisted Safety Analysis:** Planned intelligent safety insights.
+- **Journey Safety:** Concept for journey monitoring and safety check-ins.
+- **AI-Assisted Safety Analysis:** Scope for intelligent safety insights.
 - **Wellness Resources:** Safety awareness and wellness information.
 - **Current Affairs:** Relevant awareness and safety-related updates.
-- **Responsive UI:** Interface designed for different screen sizes.
+- **Responsive UI:** User-friendly interface for different screen sizes.
 
-> Note: Features may be at different stages of development.
-> AI integration, live location sharing, emergency notifications
-> and backend functionality should be considered operational
-> only after their implementation and testing.
+> **Development Note:** Features may be at different stages of
+> development. AI integration, live location sharing, emergency
+> notifications and backend functionality should be considered
+> operational only after implementation and testing.
 
 ## 🛠️ Technology Stack
 
 ### Frontend
 - React.js
-- JavaScript
+- JavaScript (ES6+)
 - Vite
 - Tailwind CSS
 - React Router
@@ -74,13 +89,12 @@ multiple safety-oriented features together in one platform.
 - Node.js
 - Express.js
 
-### Database and Other Technologies
+### Database and Tools
 - MongoDB
 - REST APIs
-- Git and GitHub
-
-> The technology list describes the project's technology stack.
-> Individual integrations may still be under development.
+- Git
+- GitHub
+- Netlify
 
 ## 📁 Project Structure
 
