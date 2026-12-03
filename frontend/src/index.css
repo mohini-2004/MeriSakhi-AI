@@ -1,0 +1,672 @@
+/* ============================================
+   MERISAKHI AI — GLOBAL DESIGN SYSTEM
+   Theme: Dusty Rose + Lavender + Blush
+   ============================================ */
+
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap');
+
+@import "tailwindcss";
+
+
+/* ============================================
+   1. LIGHT THEME — COLOR VARIABLES
+   ============================================ */
+
+:root {
+
+  /* Primary Colors */
+  --primary: #A86F8C;
+  --primary-foreground: #FFFFFF;
+
+  --secondary: #8B82B8;
+  --secondary-foreground: #FFFFFF;
+
+  /* Background */
+  --background: #FCF9FC;
+  --foreground: #302A35;
+
+  /* Cards */
+  --card: #FFFFFF;
+  --card-foreground: #302A35;
+
+  /* Muted */
+  --muted: #F4EEF5;
+  --muted-foreground: #756B7A;
+
+  /* Accent */
+  --accent: #E8B9C9;
+  --accent-foreground: #302A35;
+
+  /* Popover */
+  --popover: #FFFFFF;
+  --popover-foreground: #302A35;
+
+  /* Borders and Inputs */
+  --border: #E8DDEB;
+  --input: #F1EAF2;
+  --ring: #A86F8C;
+
+  /* Emergency */
+  --destructive: #D9364F;
+  --destructive-foreground: #FFFFFF;
+
+  /* Sidebar */
+  --sidebar: #F8F2F8;
+  --sidebar-foreground: #302A35;
+  --sidebar-primary: #A86F8C;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #F0E5F0;
+  --sidebar-accent-foreground: #302A35;
+  --sidebar-border: #E8DDEB;
+  --sidebar-ring: #A86F8C;
+
+  /* Charts */
+  --chart-1: #A86F8C;
+  --chart-2: #8B82B8;
+  --chart-3: #E8B9C9;
+  --chart-4: #B9A5D6;
+  --chart-5: #D98FA8;
+
+  /* Radius */
+  --radius: 0.75rem;
+
+  /* Shadows */
+  --shadow-offset-x: 0px;
+  --shadow-offset-y: 4px;
+  --shadow-blur: 16px;
+  --shadow-spread: 0px;
+  --shadow-color: rgba(168, 111, 140, 0.12);
+
+  /* Semantic Color Aliases */
+  --color-primary: #A86F8C;
+  --color-primary-dark: #89546F;
+  --color-primary-light: #D4A5BA;
+
+  --color-secondary: #8B82B8;
+
+  --color-background: #FCF9FC;
+  --color-surface: #FFFFFF;
+  --color-surface-dim: #F4EEF5;
+
+  --color-on-surface: #302A35;
+  --color-on-surface-variant: #756B7A;
+
+  --color-outline: #A89AAA;
+  --color-outline-variant: #E8DDEB;
+
+  --color-surface-container-high: #F4EEF5;
+  --color-surface-container-highest: #EEE5F0;
+  --color-surface-container-low: #F8F2F8;
+  --color-surface-container-lowest: #FFFFFF;
+
+  /* Fonts */
+  --font-headline: 'Merriweather', serif;
+  --font-body: 'Manrope', sans-serif;
+  --font-label: 'Manrope', sans-serif;
+  --font-serif: 'Merriweather', serif;
+}
+
+
+/* ============================================
+   2. DARK THEME
+   ============================================ */
+
+.dark {
+
+  --primary: #D49AB5;
+  --primary-foreground: #241923;
+
+  --secondary: #AAA0D5;
+  --secondary-foreground: #211D2A;
+
+  --background: #211D27;
+  --foreground: #F8EFF7;
+
+  --card: #302838;
+  --card-foreground: #F8EFF7;
+
+  --muted: #393140;
+  --muted-foreground: #BDB0C3;
+
+  --accent: #65485D;
+  --accent-foreground: #F8EFF7;
+
+  --popover: #302838;
+  --popover-foreground: #F8EFF7;
+
+  --border: #514356;
+  --input: #393140;
+  --ring: #D49AB5;
+
+  --destructive: #F06478;
+  --destructive-foreground: #FFFFFF;
+
+  --sidebar: #28222E;
+  --sidebar-foreground: #F8EFF7;
+  --sidebar-primary: #D49AB5;
+  --sidebar-primary-foreground: #241923;
+  --sidebar-accent: #393140;
+  --sidebar-accent-foreground: #F8EFF7;
+  --sidebar-border: #514356;
+  --sidebar-ring: #D49AB5;
+
+  --chart-1: #D49AB5;
+  --chart-2: #AAA0D5;
+  --chart-3: #E8B9C9;
+  --chart-4: #B9A5D6;
+  --chart-5: #D98FA8;
+
+  --color-primary: #D49AB5;
+  --color-primary-dark: #B87D9B;
+  --color-primary-light: #E5BBD0;
+
+  --color-secondary: #AAA0D5;
+
+  --color-background: #211D27;
+  --color-surface: #302838;
+  --color-surface-dim: #393140;
+
+  --color-on-surface: #F8EFF7;
+  --color-on-surface-variant: #BDB0C3;
+
+  --color-outline: #A89AAA;
+  --color-outline-variant: #514356;
+
+  --color-surface-container-high: #393140;
+  --color-surface-container-highest: #45394B;
+  --color-surface-container-low: #28222E;
+  --color-surface-container-lowest: #302838;
+}
+
+
+/* ============================================
+   3. TAILWIND THEME CONFIGURATION
+   ============================================ */
+
+@theme inline {
+
+  --color-primary: var(--primary);
+  --color-primary-container: #D4A5BA;
+
+  --color-secondary: var(--secondary);
+
+  --color-background: var(--background);
+  --color-surface: var(--card);
+  --color-surface-dim: var(--muted);
+
+  --color-on-surface: var(--foreground);
+  --color-on-surface-variant: var(--muted-foreground);
+
+  --color-outline: var(--outline, #A89AAA);
+  --color-outline-variant: var(--border);
+
+  --color-surface-container-high: var(--muted);
+  --color-surface-container-highest: var(--input);
+  --color-surface-container-low: var(--sidebar);
+  --color-surface-container-lowest: var(--card);
+
+  --font-headline: 'Merriweather', serif;
+  --font-body: 'Manrope', sans-serif;
+  --font-label: 'Manrope', sans-serif;
+  --font-serif: 'Merriweather', serif;
+}
+
+
+/* ============================================
+   4. GLOBAL BASE STYLES
+   ============================================ */
+
+@layer base {
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-on-surface font-body antialiased;
+
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Manrope', sans-serif;
+    background-color: var(--background);
+    color: var(--foreground);
+    transition:
+      background-color 200ms ease,
+      color 200ms ease;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: 'Merriweather', serif;
+    color: var(--foreground);
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    font: inherit;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  a {
+    text-decoration: none;
+  }
+
+  img {
+    max-width: 100%;
+  }
+
+  ::selection {
+    background: rgba(168, 111, 140, 0.25);
+    color: var(--foreground);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 3px;
+  }
+}
+
+
+/* ============================================
+   5. REUSABLE COMPONENT STYLES
+   ============================================ */
+
+@layer components {
+
+  /* Primary Button */
+
+  .btn-primary {
+    @apply bg-primary text-white font-label font-bold px-6 py-3 rounded-xl;
+
+    box-shadow: 0 4px 12px rgba(168, 111, 140, 0.20);
+
+    transition: all 200ms ease;
+  }
+
+  .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 18px rgba(168, 111, 140, 0.28);
+  }
+
+  .btn-primary:active {
+    transform: translateY(0);
+  }
+
+
+  /* Secondary Button */
+
+  .btn-secondary {
+    background: rgba(168, 111, 140, 0.10);
+    color: var(--primary);
+
+    @apply font-label font-bold px-6 py-3 rounded-xl;
+
+    border: 1px solid rgba(168, 111, 140, 0.15);
+
+    transition: all 200ms ease;
+  }
+
+  .btn-secondary:hover {
+    background: rgba(168, 111, 140, 0.18);
+    transform: translateY(-1px);
+  }
+
+
+  /* 3D Button */
+
+  .btn-3d {
+    box-shadow: 0 4px 0 #89546F;
+    transition: all 100ms ease;
+  }
+
+  .btn-3d:active {
+    transform: translateY(2px);
+    box-shadow: 0 2px 0 #89546F;
+  }
+
+
+  /* Premium Card */
+
+  .card-premium {
+    background: var(--card);
+
+    @apply rounded-3xl p-6 md:p-8;
+
+    border: 1px solid var(--border);
+
+    box-shadow: 0 4px 20px rgba(75, 50, 75, 0.04);
+
+    transition:
+      transform 200ms ease,
+      box-shadow 200ms ease;
+  }
+
+  .card-premium:hover {
+    box-shadow: 0 8px 28px rgba(168, 111, 140, 0.10);
+  }
+
+
+  /* Glass Card */
+
+  .glass-card {
+    background: rgba(255, 255, 255, 0.78);
+
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+
+    @apply border border-outline-variant/30 rounded-2xl;
+  }
+
+  .dark .glass-card {
+    background: rgba(48, 40, 56, 0.85);
+  }
+
+
+  /* Form Input */
+
+  .form-input {
+    width: 100%;
+    min-height: 46px;
+
+    background: var(--muted);
+    color: var(--foreground);
+
+    border: 1px solid var(--border);
+    border-radius: 12px;
+
+    padding: 12px 16px;
+
+    font-family: 'Manrope', sans-serif;
+
+    transition: all 200ms ease;
+  }
+
+  .form-input:focus {
+    background: var(--card);
+    border-color: var(--primary);
+
+    box-shadow: 0 0 0 3px rgba(168, 111, 140, 0.12);
+
+    outline: none;
+  }
+
+  .form-input::placeholder {
+    color: var(--muted-foreground);
+  }
+
+
+  /* Hero Gradient */
+
+  .gradient-hero {
+    background:
+      radial-gradient(
+        circle at 85% 20%,
+        rgba(232, 185, 201, 0.28),
+        transparent 35%
+      ),
+      linear-gradient(
+        135deg,
+        #FCF9FC 0%,
+        #F8F2F8 50%,
+        #F1EAF6 100%
+      );
+
+    position: relative;
+    overflow: hidden;
+  }
+
+
+  /* Background Texture */
+
+  .bg-texture {
+    background-color: var(--sidebar);
+
+    background-image:
+      radial-gradient(
+        rgba(168, 111, 140, 0.5) 0.5px,
+        transparent 0.5px
+      );
+
+    background-size: 22px 22px;
+
+    opacity: 0.08;
+
+    @apply absolute inset-0 pointer-events-none;
+  }
+
+
+  /* Signature Shadow */
+
+  .shadow-signature {
+    box-shadow: 0 5px 20px rgba(168, 111, 140, 0.12);
+  }
+
+
+  /* Material Symbols */
+
+  .material-symbols-outlined {
+    font-variation-settings:
+      'FILL' 0,
+      'wght' 400,
+      'GRAD' 0,
+      'opsz' 24;
+  }
+
+  .material-symbols-fill {
+    font-variation-settings:
+      'FILL' 1,
+      'wght' 400,
+      'GRAD' 0,
+      'opsz' 24;
+  }
+
+
+  /* Emergency SOS Button */
+
+  .sos-button {
+    background: #D9364F;
+    color: #FFFFFF;
+
+    box-shadow: 0 5px 18px rgba(217, 54, 79, 0.25);
+
+    transition: all 200ms ease;
+  }
+
+  .sos-button:hover {
+    background: #BD2942;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 22px rgba(217, 54, 79, 0.32);
+  }
+
+
+  /* Status Indicators */
+
+  .status-safe {
+    background: #E6F5EB;
+    color: #247A49;
+  }
+
+  .status-warning {
+    background: #FFF2D9;
+    color: #94631A;
+  }
+
+  .status-danger {
+    background: #FCE7EA;
+    color: #B4233B;
+  }
+
+}
+
+
+/* ============================================
+   6. ANIMATIONS
+   ============================================ */
+
+@keyframes slideInFromRight {
+  from {
+    transform: translateX(20px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideInFromLeft {
+  from {
+    transform: translateX(-20px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes pulseSoft {
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.75;
+  }
+}
+
+.animate-in {
+  animation-duration: 500ms;
+  animation-fill-mode: both;
+}
+
+.slide-in-from-right {
+  animation-name: slideInFromRight;
+}
+
+.slide-in-from-left {
+  animation-name: slideInFromLeft;
+}
+
+.fade-in {
+  animation-name: fadeIn;
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+.animate-pulse-soft {
+  animation: pulseSoft 2s ease-in-out infinite;
+}
+
+
+/* Accordion Animations */
+
+@keyframes accordion-down {
+  from {
+    height: 0;
+  }
+
+  to {
+    height: var(--radix-accordion-content-height);
+  }
+}
+
+@keyframes accordion-up {
+  from {
+    height: var(--radix-accordion-content-height);
+  }
+
+  to {
+    height: 0;
+  }
+}
+
+.animate-accordion-down {
+  animation: accordion-down 0.2s ease-out;
+}
+
+.animate-accordion-up {
+  animation: accordion-up 0.2s ease-out;
+}
+
+
+/* ============================================
+   7. SCROLLBAR
+   ============================================ */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D4B8CA;
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary);
+}
+
+
+/* ============================================
+   8. ACCESSIBILITY
+   ============================================ */
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+}
